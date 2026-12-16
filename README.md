@@ -43,4 +43,4 @@ fpc -Mobjfpc -Sh -O2 -vew -Fu"src" -FU"compile" "src\main.pas"
 4. Jalan Raya.
 5. Persimpangan Ramai.
 
-Kata kunci Pascal, tipe data bawaan, dan fungsi SDL3 tidak diterjemahkan karena merupakan bagian dari bahasa dan library.
+
